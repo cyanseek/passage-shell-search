@@ -1,0 +1,49 @@
+{
+  "benchmark": {
+    "config": "256x256",
+    "dataset_id": "thalesgroup/passage",
+    "dataset_revision": "c09cc5a21a55a93e7c09d47368d5f5bf75cb8fae",
+    "resolution": 256,
+    "split": "validation"
+  },
+  "candidate_id": "cyanseek-shell-search",
+  "candidate_label": "cyanseek-shell-search",
+  "evidence": {
+    "input_index_sha256": "73735d2a7e45a6298b287eabce2c3586765b86ca6b9f60fa97850c46256bee1c",
+    "manifest_sha256": "426f3b3ccb2580cc15b231062f9d7947fc5642a72b4463890c431c8c5c52a26b",
+    "run_sha256": "e2af9b7706893deabd386a7cc5b10235499500b02c376073669bb473c9bb03a0",
+    "score_sha256": "6ced75f117761e7cf3ecc1b1b6567a5acb88f9f2d872672b6173dbb7a53f160a"
+  },
+  "execution": "cpu",
+  "family": "classical",
+  "latency": {
+    "boundary": "raw_in_memory_arrays_to_emitted_path_non_supervised",
+    "n_censored": 0,
+    "p50_ms": 1.277683,
+    "p95_ms": 2.6793,
+    "p99_ms": 3.225626
+  },
+  "metrics": {
+    "cost_regret_median": 0.0,
+    "cost_regret_p90": 0.0,
+    "obstacle_violation_rate": 0.0,
+    "path_assd": 0.0,
+    "path_hausdorff_p95": 0.0,
+    "success_rate": 1.0
+  },
+  "n_expected": 1024,
+  "profile_id": "pilot-validation-r256/v1",
+  "seed": null,
+  "status": "measured_unadmitted",
+  "status_counts": {
+    "ok": 1024
+  },
+  "target": "local-wsl-x86-64-cpu",
+  "training": {
+    "gpu_seconds": 0.0,
+    "seed": null,
+    "selection": "reference"
+  },
+  "verification": null,
+  "version": "1.0.0"
+}

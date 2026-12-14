@@ -1,0 +1,66 @@
+{
+  "schema": "passage-candidate-package/v1",
+  "candidate_id": "cyanseek-shell-search",
+  "version": "1.0.0",
+  "family": "classical",
+  "entrypoint": "planner:Planner",
+  "kwargs": {},
+  "python": "3.12",
+  "backends": [
+    "cpu"
+  ],
+  "seed": null,
+  "dataset": {
+    "id": "thalesgroup/passage",
+    "revision": "c09cc5a21a55a93e7c09d47368d5f5bf75cb8fae",
+    "config": "256x256",
+    "cost_model": "elevation",
+    "cost_weight": 62.4
+  },
+  "budget": {
+    "wall_time_ms": 5000
+  },
+  "precision": "float64",
+  "training": {
+    "split": "none",
+    "test_usage": "No test scenes, labels, routes or per-scene test results were used. The public leaderboard was consulted for aggregate context.",
+    "procedure": "Deterministic search with no learned parameters. Variants selected on the calibration split. The standard qualification preparation uses one training record to populate its required scale field. The planner receives neither the scale nor supervision."
+  },
+  "license": "LicenseRef-PASSAGE-Evaluation",
+  "image": {
+    "recipe": "Containerfile",
+    "reference": null
+  },
+  "artifacts": [
+    {
+      "path": "search.cpp",
+      "sha256": null,
+      "role": "code"
+    },
+    {
+      "path": "planner.py",
+      "sha256": null,
+      "role": "code"
+    },
+    {
+      "path": "runtime.lock",
+      "sha256": null,
+      "role": "lock"
+    },
+    {
+      "path": "Containerfile",
+      "sha256": null,
+      "role": "recipe"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": null,
+      "role": "notice"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": null,
+      "role": "notice"
+    }
+  ]
+}

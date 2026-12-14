@@ -1,0 +1,66 @@
+{
+  "artifacts": [
+    {
+      "path": "search.cpp",
+      "role": "code",
+      "sha256": "4a0e1e4ea1f61c0931c33e10461e688e384a4b20fdeb5ac066153b8ad123bcc6"
+    },
+    {
+      "path": "planner.py",
+      "role": "code",
+      "sha256": "bd3cc0bf703115ac6e8cdf83c2502ffa82df45a24829001d06aaa87b659d7889"
+    },
+    {
+      "path": "runtime.lock",
+      "role": "lock",
+      "sha256": "41bc0c05859e0ef142ea2ad847e27dd966ef3c0676361e6facb69cc251d5993e"
+    },
+    {
+      "path": "Containerfile",
+      "role": "recipe",
+      "sha256": "70091ca423cc64b065d9e1b4d6e541f0ec56995709a43fd0a8eed6b9363399ed"
+    },
+    {
+      "path": "LICENSE",
+      "role": "notice",
+      "sha256": "811b8dda96a023ca07fa5fc51c5e25eca141a89cb47af3e3f40300b3b740afaf"
+    },
+    {
+      "path": "NOTICE.md",
+      "role": "notice",
+      "sha256": "14b0754488484cb136fc24a1cdab87869cb6afe5133892a7b40e8217569381e3"
+    }
+  ],
+  "backends": [
+    "cpu"
+  ],
+  "budget": {
+    "wall_time_ms": 5000
+  },
+  "candidate_id": "cyanseek-shell-search",
+  "dataset": {
+    "config": "256x256",
+    "cost_model": "elevation",
+    "cost_weight": 62.4,
+    "id": "thalesgroup/passage",
+    "revision": "c09cc5a21a55a93e7c09d47368d5f5bf75cb8fae"
+  },
+  "entrypoint": "planner:Planner",
+  "family": "classical",
+  "image": {
+    "recipe": "Containerfile",
+    "reference": null
+  },
+  "kwargs": {},
+  "license": "LicenseRef-PASSAGE-Evaluation",
+  "precision": "float64",
+  "python": "3.12",
+  "schema": "passage-candidate-package/v1",
+  "seed": null,
+  "training": {
+    "procedure": "Deterministic search with no learned parameters. Variants selected on the calibration split. The standard qualification preparation uses one training record to populate its required scale field. The planner receives neither the scale nor supervision.",
+    "split": "none",
+    "test_usage": "No test scenes, labels, routes or per-scene test results were used. The public leaderboard was consulted for aggregate context."
+  },
+  "version": "1.0.0"
+}
